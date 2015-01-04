@@ -16,3 +16,5 @@ This is added as a basic guide for how to use the _FractalWednesday_ python fram
             -1.764 + 0.01j 
 ***
             -1.772 + 0.013j
+***
+            -1.254024 + 0.046569j
