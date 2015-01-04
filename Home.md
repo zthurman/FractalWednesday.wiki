@@ -9,5 +9,5 @@ This is added as a basic guide for how to use the FractalWednesday python framew
     for the zoom; the third and fourth parameters are the initial z (zoom) value z_i and final z value    z_f   of    the dive
 
     * **Parameters of Interest for ci**
-    * Real    Imaginary     
+    * Real   + Imaginary     
     -0.74591 + 0.11254j
