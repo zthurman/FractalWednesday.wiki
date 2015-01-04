@@ -10,13 +10,13 @@ This is added as a basic guide for how to use the _FractalWednesday_ python fram
 
     * **Parameters of Interest for ci**
         * Real   + Imaginary     
-        -0.74591 + 0.11254j
+        -0.74591 + 0.11254i
 ***
 
-            -1.764 + 0.01j 
+            -1.764 + 0.01i
 ***
-            -1.772 + 0.013j
+            -1.772 + 0.013i
 ***
-            -1.254024 + 0.046569j
+            -1.254024 + 0.046569i
 ***
             0.001643721971153 - 0.822467633298876i
