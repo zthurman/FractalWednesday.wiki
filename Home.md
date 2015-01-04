@@ -22,4 +22,4 @@ This is added as a basic guide for how to use the _FractalWednesday_ python fram
             0.001643721971153 - 0.822467633298876i
 
 * **mandelbrot.py** contains the functions that the segmented-zoom-generator uses to create the zooms
-    * **def gen_palette():** function which creates the color pallete
+    * **def gen_palette():** function which creates the color pallete for the complex plane
