@@ -20,3 +20,5 @@ This is added as a basic guide for how to use the _FractalWednesday_ python fram
             -1.254024 + 0.046569i
 ***
             0.001643721971153 - 0.822467633298876i
+
+* **mandelbrot.py** contains the **def gen_palette():** function which creates the color pallete
