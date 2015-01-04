@@ -12,4 +12,5 @@ This is added as a basic guide for how to use the FractalWednesday python framew
         * Real   + Imaginary     
         -0.74591 + 0.11254j
 ***
+
         -1.764 + 0.01j 
