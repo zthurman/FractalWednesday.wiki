@@ -19,7 +19,7 @@ This is added as a basic guide for how to use the _FractalWednesday_ python fram
 ***
             -1.254024 + 0.046569i
 ***
-            0.001643721971153 - 0.822467633298876i [here](https://www.dropbox.com/s/d7vqxqmp3jc90kb/RealZoom.mp4?dl=0), [modified color pallette](https://www.youtube.com/watch?v=TegAYwqiUSI&feature=youtu.be)
+            0.001643721971153 - 0.822467633298876i [here](https://www.dropbox.com/s/d7vqxqmp3jc90kb/RealZoom.mp4?dl=0), [modified color pallette](https://www.youtube.com/watch?v=TegAYwqiUSI&feature=youtu.be), [modified color palette, medium speed, 1100 max_i](https://www.youtube.com/watch?v=_ei0jTbldbc)
 
 * **mandelbrot.py** contains the functions that the segmented-zoom-generator uses to create the zooms
     * **def gen_palette():** function which creates the color pallete for the complex plane, hsv to rgb
