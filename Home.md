@@ -24,13 +24,21 @@ This is added as a basic guide for how to use the _FractalWednesday_ python fram
             0.001643721971153 - 0.822467633298876i [here](https://www.dropbox.com/s/d7vqxqmp3jc90kb/RealZoom.mp4?dl=0), [modified color pallette](https://www.youtube.com/watch?v=TegAYwqiUSI&feature=youtu.be), [modified color palette, medium speed, 1100 max_i](https://www.youtube.com/watch?v=_ei0jTbldbc)
 ***
      *alternate c initial values for zoom coordinates when that becomes applicable
+
          *c = -0.74591 + 0.11254j
+
          *c = -1.764 + 0.01j
+
          *c = -1.772 + 0.013j
+
          *c = -1.254024 + 0.046569j
+
          *c = -0.95 + 0.24387j
+
          *c = -0.925 + 0.26785j
+
          *c = -0.1011 + 0.9563j
+
          *c = 0.001643721971153 - 0.822467633298876j
 
 * **mandelbrot.py** contains the functions that the segmented-zoom-generator uses to create the zooms
