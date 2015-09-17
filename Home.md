@@ -26,6 +26,6 @@ This is added as a basic guide for how to use the _FractalWednesday_ python fram
 * **mandelbrot.py** contains the functions that the segmented-zoom-generator uses to create the zooms
     * **def gen_palette():** function which creates the color pallete for the complex plane, hsv to rgb
 
-* **PerturbedMandel.py** contains a rendered perturbation theory implementation of the Mandelbrot set
+* **PerturbedMandelbrot.py** contains a rendered perturbation theory implementation of the Mandelbrot set
 
 * **mandelbrot_vispy0.py** contains an attempt at rendering a perturbation theory implementation of the Mandelbrot set using OpenGL.
